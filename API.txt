@@ -1,0 +1,12 @@
+http://192.168.1.100/read-one/ns=4;i=187
+
+Read one node -> http://localhost:8002/read-one/ns=2;i=1005
+http://localhost:8002/read-one-raw/ns=2;i=1005
+
+Read all nodes -> http://localhost:8002/read-all
+http://localhost:8002/read-all-raw
+
+Time range -> http://localhost:8002/read-range/ns%3D4%3Bi=60?start=2025-06-02T00:00:00&end=2025-06-03T00:00:00
+http://localhost:8002/read-range-raw/ns%3D2%3Bi=1005?start=2025-10-09T00:00:00&end=2025-10-10T00:00:00
+http://localhost:7002/write-node
+http://localhost:8002/db-status

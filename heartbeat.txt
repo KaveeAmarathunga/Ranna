@@ -1,0 +1,4 @@
+Heartbeat time: 2025-10-15 11:36:31.937
+Status: ✅ Active (Data flowing)
+Last data received: 2025-10-15 11:36:31.937
+Minutes since last data: 0
